@@ -1,14 +1,14 @@
 ### Hi there 👋
 
 
-**Rakeshozon/Rakeshozon** is a ✨ _special_ ✨ repository because i could connect with you (yes you , who are reading this now..) 
+# Hi, I'm Rakesh 👋
 
+I'm an **ECE graduate (9.32 CGPA)** based in **Bengaluru**.
 
-- 🔭 I’m currently working on ELectronics /robotics, IOT ,web developemnt and app developmet
-- 🌱 I’m currently learning  Machine learning , cloud computing,kotlin development and kubernates
-- 👯 I’m looking to collaborate on robotics and iot
+At **BEL**, I worked with RF instrumentation such as **VNAs, spectrum analysers and oscilloscopes**. I build embedded and RF hardware with **ESP32, LoRa and KiCad**, and I'm now building **Python-based automated test setups for analog circuits**.
 
-- 💬 Ask me about :- when to collabarate😂
-- 📫 How to reach me:  rakeshozon@gmail.com / technically u can find me with rakeshozon name or id in any social media
+I'm interested in **product and test engineering** for analog and mixed-signal devices.
+
+📫 **Contact:** [rakeshozon@gmail.com](mailto:rakeshozon@gmail.com)
 
 
