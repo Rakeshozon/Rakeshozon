@@ -3,7 +3,7 @@
 
 # Hi, I'm Rakesh 👋
 
-I'm an **ECE graduate (9.32 CGPA)** based in **Bengaluru**.
+I'm an **ECE graduate ** based in **Bengaluru**.
 
 At **BEL**, I worked with RF instrumentation such as **VNAs, spectrum analysers and oscilloscopes**. I build embedded and RF hardware with **ESP32, LoRa and KiCad**, and I'm now building **Python-based automated test setups for analog circuits**.
 
